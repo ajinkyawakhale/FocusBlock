@@ -1,0 +1,27 @@
+{
+  "name": "focusblock",
+  "version": "1.0.0",
+  "description": "Browser extension to book Focus Time blocks on Google Calendar",
+  "private": true,
+  "scripts": {
+    "build": "webpack --mode production",
+    "build:dev": "webpack --mode development",
+    "build:chrome": "BROWSER=chrome webpack --mode production",
+    "build:firefox": "BROWSER=firefox webpack --mode production",
+    "build:safari": "BROWSER=safari webpack --mode production",
+    "watch": "webpack --mode development --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^12.0.2",
+    "css-loader": "^6.10.0",
+    "mini-css-extract-plugin": "^2.8.0",
+    "webpack": "^5.90.0",
+    "webpack-cli": "^5.1.4"
+  },
+  "browserslist": [
+    "last 2 Chrome versions",
+    "last 2 Firefox versions",
+    "last 2 Safari versions"
+  ]
+}
